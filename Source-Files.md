@@ -24,6 +24,7 @@ fileblocks: {
 #### src
 
 Type: `String`
+
 The full path to the source file.
 
 > **Note**: The _grunt-file-blocks_ task assumes that this property specifies an individual file. If a file matching pattern is used that results in multiple matches all but the first file will be ignored.
@@ -31,14 +32,17 @@ The full path to the source file.
 #### dest (optional)
 
 Type: `String`
+
 The full path to the destination file. If this property is omitted the task will modify the source file in place.
 
 #### blocks
 
 Type: `Object[]`
+
 An array of [[block|Blocks]] configuration objects.
 
-#### options
+#### options (optional)
 
 Type: `Object`
+
 A object that specifies any of the task [[options|Options]].
