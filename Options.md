@@ -73,7 +73,7 @@ An object that defines values for templates. Templates may override the default 
 ```js
 templates: {
   css: '<link href="${file}" rel="stylesheet" data-custom="value"/>'
-  custom: '<!-- Matched: %{file} -->'
+  custom_md: '+ %{file}'
 }
 ```
 
