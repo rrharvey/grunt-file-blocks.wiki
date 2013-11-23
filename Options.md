@@ -35,35 +35,35 @@ fileblocks: {
 
 # Options
 
-## removeBlock
+### removeBlock
 
 Type: `Boolean`
 Default value: `false`
 
 If true the entire block, including comment anchors, is removed during processing.
 
-## removeAnchors
+### removeAnchors
 
 Type: `Boolean`
 Default value: `false`
 
 If true the comments that serve as a block anchor are removed during processing.
 
-## removeFiles
+### removeFiles
 
 Type: `Boolean`
 Default value: `false`
 
 If true, existing tags that no longer have a matching file will be removed during processing.
 
-## prefix
+### prefix
 
 Type: `String`
 Default value: `undefined`
 
 A prefix that will be added to the path of every matched file before it is inserted into a block.
 
-## templates
+### templates
 
 Type: `Object`
 Default value: `undefined`
