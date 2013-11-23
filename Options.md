@@ -68,7 +68,7 @@ A prefix that will be added to the path of every matched file before it is inser
 Type: `Object`
 Default value: `undefined`
 
-An object that defines values for templates. Templates may override the default templates or specify custom templates. The token `%{file}` will be replaced with a matched path and file name.
+An object that defines values for templates. Templates may override the [[default|Templates]] templates or specify custom templates. The token `%{file}` will be replaced with a matched path and file name.
 
 ```js
 templates: {
