@@ -54,7 +54,7 @@ If true the comments that serve as a block anchor are removed during processing.
 Type: `Boolean`
 Default value: `false`
 
-If true, existing tags that no longer have a matching file will be removed during processing.
+If true, lines that were previously added that no longer have a matching file will be removed.
 
 ### prefix
 
