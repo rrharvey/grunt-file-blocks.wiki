@@ -33,20 +33,15 @@ Each source file in the Gruntfile configuration defines a _blocks_ array. Each e
 fileblocks: {
   my_target: {
     src: 'index.html'
-    blocks: [
-      { name: 'scripts', src: 'app/js/*.js' /* Optional block level options */}
+    blocks: {
+      'scripts': { src: 'app/js/*.js' /* Optional block level options */}
       /*... additional block configurations */
-    ]
+    }
   }
 }
 ```
 
 ### Block Configuration Object Properties
-
-#### name
-
-Type: `String`
-The name of the block. This name must match the one in the start anchor.
 
 #### src
 
