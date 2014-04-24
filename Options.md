@@ -49,6 +49,13 @@ Default value: `false`
 
 If true the comments that serve as a block anchor are removed during processing.
 
+### rebuild
+
+Type: `Boolean`
+Default value: `false`
+
+Removes all files from the block on each run and rebuilds based on the file matching patterns.
+
 ### removeFiles
 
 Type: `Boolean`
