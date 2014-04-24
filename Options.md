@@ -55,6 +55,7 @@ Type: `Boolean`
 Default value: `false`
 
 Removes all files from the block on each run and rebuilds based on the file matching patterns.
+> **Note:** This option overrides the removeFiles option.
 
 ### removeFiles
 
