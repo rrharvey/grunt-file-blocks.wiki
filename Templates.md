@@ -10,3 +10,16 @@ templates: {
   'raw': '${file}'
 }
 ```
+
+### Template Functions
+A template function can be used to modify the file name to be inserted.
+
+```js
+options: {
+ templatesFn: {
+      js: function (file) {
+        return file.substring(3);
+      }
+    }
+}
+```
