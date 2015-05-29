@@ -1,18 +1,19 @@
 # Source Files
 
-A source file is one that will be modified by the _grunt-file-blocks_ task. A single file or multiple files may be configured for each Grunt task target.
+A source file is one that will be modified by the _grunt-file-blocks_ task. A file matching pattern, or array of patterns, may be configured for each Grunt task target.
 
 ### Example Configuration
 ```js
 fileblocks: {
   target_one: {
-    src: 'index.html',
+    src: '*.html',
     dest: 'tmp/index.html',
     blocks: []
   },
   target_two: {
     files: [
       { src: 'index.html', blocks: [] },
+      { src: 'app/*.html', blocks: [] },
       { src: 'login.html', blocks: [] }
     ]
   }
@@ -25,9 +26,7 @@ fileblocks: {
 
 Type: `String`
 
-The full path to the source file.
-
-> **Note**: The _grunt-file-blocks_ task assumes that this property specifies an individual file. If a file matching pattern is used that results in multiple matches all but the first file will be ignored.
+A globbing pattern that identifies source files.
 
 #### dest (optional)
 
